@@ -61,8 +61,8 @@
   <text x="610" y="174" font-size="19"><tspan fill="#0a6e3d">&gt; Software / AIML </tspan><tspan class="cursor" fill="#0a6e3d">█</tspan></text>
   <text x="610" y="197" font-size="14"  letter-spacing="0" fill="#57606a">⚡ Building, breaking, learning, repeating.</text>
   <line x1="610" y1="213.0" x2="972" y2="213.0" stroke="#d0d7de" stroke-width="1"/>
-  <text x="610" y="241" font-size="16"><tspan fill="#9a5b00">Languages: </tspan><tspan fill="#1f2328">Go, Python, Java</tspan></text>
-      <text x="610" y="265" font-size="16" fill="#1f2328">TypeScript, C++</text>
+  <text x="610" y="241" font-size="16"><tspan fill="#9a5b00">Languages: </tspan><tspan fill="#1f2328">Rust, Go, Python, Java</tspan></text>
+      <text x="610" y="265" font-size="16" fill="#1f2328">TypeScript, C++, SQL</text>
   <text x="610" y="289" font-size="16"><tspan fill="#9a5b00">Tech Stack: </tspan><tspan fill="#1f2328">Langchain, Langgraph, Fa…</tspan></text>
   <text x="610" y="313" font-size="16"><tspan fill="#9a5b00">Speaks: </tspan><tspan fill="#1f2328">English, Hindi, Telugu</tspan></text>
   <text x="610" y="337" font-size="16"><tspan fill="#9a5b00">Hobbies: </tspan><tspan fill="#1f2328">OSS contributions, coding</tspan></text>
@@ -71,12 +71,12 @@
   <text x="610" y="407" font-size="13.5" letter-spacing="1" fill="#9a5b00">// live status <tspan fill="#57606a" letter-spacing="0">(auto-refreshed by CI)</tspan></text>
   <text x="610" y="431" font-size="16"><tspan fill="#9a5b00">Age: </tspan><tspan fill="#1f2328">22y 2m 7d</tspan></text>
   <text x="610" y="455" font-size="16"><tspan fill="#9a5b00">Account age: </tspan><tspan fill="#1f2328">2y 11m · joined Dec 2023</tspan></text>
-  <text x="610" y="479" font-size="16"><tspan fill="#9a5b00">Contributions (yr): </tspan><tspan fill="#1f2328">813</tspan></text>
+  <text x="610" y="479" font-size="16"><tspan fill="#9a5b00">Contributions (yr): </tspan><tspan fill="#1f2328">817</tspan></text>
   <text x="610" y="503" font-size="16"><tspan fill="#9a5b00">Profile views: </tspan><tspan fill="#1f2328">890</tspan></text>
-  <text x="610" y="527" font-size="16"><tspan fill="#9a5b00">Total commits: </tspan><tspan fill="#1f2328">674</tspan></text>
+  <text x="610" y="527" font-size="16"><tspan fill="#9a5b00">Total commits: </tspan><tspan fill="#1f2328">678</tspan></text>
   <text x="610" y="551" font-size="16"><tspan fill="#9a5b00">Stars earned: </tspan><tspan fill="#1f2328">0</tspan></text>
   <text x="610" y="575" font-size="16"><tspan fill="#9a5b00">Followers / Following: </tspan><tspan fill="#1f2328">2 / 1</tspan></text>
-  <text x="610" y="599" font-size="16"><tspan fill="#9a5b00">Lines changed: </tspan><tspan fill="#0a6e3d">+1,445,106</tspan><tspan fill="#57606a"> / </tspan><tspan fill="#c62828">-152,254</tspan></text>
+  <text x="610" y="599" font-size="16"><tspan fill="#9a5b00">Lines changed: </tspan><tspan fill="#0a6e3d">+1,445,107</tspan><tspan fill="#57606a"> / </tspan><tspan fill="#c62828">-152,255</tspan></text>
   <line x1="610" y1="615.0" x2="972" y2="615.0" stroke="#d0d7de" stroke-width="1"/>
   <text x="610" y="645" font-size="13.5" letter-spacing="1" fill="#9a5b00">$ cat contact.sh</text>
   <g><circle cx="613.5" cy="669.5" r="3.5" class="live-dot" fill="#0a6e3d"/><text x="628" y="674" font-size="11.5" letter-spacing="1" fill="#57606a">STATUS</text><text x="723" y="674" font-size="14.5" fill="#1f2328">open to work</text></g>
